@@ -1,14 +1,14 @@
 # Привет!) Мы ИУ7 :]
 
 ## **ДИСКЛЕЙМЕР**
-- Наличие репозитория с рефернсом кода не должен являться причиной списать для Вас. Вы взрослый человек и Вы сами должны понимать, что выбор сделан конкретно Вами, а не тем что данная организация существует.
+- Наличие репозитория с рефернсом кода не должен являться причиной списать для Вас. Вы взрослый человек и Вы сами должны понимать, что выбор сделан конкретно Вами, а не тем, что данная организация существует.
 - Мы просим уважать труд Преподавателя, который будет проверять Вашу работу.
-- Все репозитории перечисленные здесь уже были опубликованы в GitHub, данная организация не является тем что напрямую причастно к публикации репозитория.
-- Если Вы являетесь правообладателем репозитория форкнутым в данной организации, Вы можете обратиться в дисскуссию с просьбой удалить форк Вашего репозитория.
+- Все репозитории, перечисленные здесь, уже были опубликованы в GitHub; данная организация не причастна напрямую к публикации репозитория.
+- Если Вы являетесь правообладателем репозитория, форкнутого в данной организации, Вы можете обратиться в дисскуссию с просьбой удалить форк Вашего репозитория.
 
 #### Как удалить форк репозитория
-Чтоб удалить конкретный форк репозитория напишите коммент в [этой дискуссии](https://github.com/orgs/bmstu-software-engineering/discussions/6).
-ETA ответа 5 рабочих дней.
+Чтобы удалить конкретный форк репозитория, напишите коммент в [этой дискуссии](https://github.com/orgs/bmstu-software-engineering/discussions/6).
+ETA ответа: 5 рабочих дней.
 
 ## Содержание
 - [Мотивация](#мотивация)
@@ -17,14 +17,15 @@ ETA ответа 5 рабочих дней.
 - [2 курс](#2-курс)
 - [3 курс](#3-курс)
 - [4 курс](#4-курс)
+- [Магистратура](#магистратура)
 - [Проекты и инструменты](#проекты-и-инструменты)
 
 ## Мотивация
 
 Данная организация представляет собой большое количество форков разных репозиториев когда-то студентов ИУ7. Зачем? 
-- Удобно когда есть общий и обновляемый источник референсов;
+- Удобно, когда есть общий и обновляемый источник референсов;
 - Обмен опытом;
-- По различным обстоятельствам репозиторий может быть удалён его создателем и бесценные материалы канут в Лету.
+- По различным обстоятельствам репозиторий может быть удалён его создателем, и бесценные материалы канут в Лету.
 
 ## Фидбетчика
 [Клик](https://github.com/orgs/bmstu-software-engineering/discussions).
@@ -33,11 +34,10 @@ ETA ответа 5 рабочих дней.
 
 ## Общие материалы
 
-Часть из них приватная, часть публичная, напиши в чате одного из потоков 2-5 что хочешь присоединиться и мы добавим тебя!
+Часть из них приватная, часть публичная. Напиши в чате одного из потоков 2-5, что хочешь присоединиться, и мы добавим тебя!
 
 ### 📚 Сборники материалов по всему курсу
 - [**4th_semester_BMSTU**](https://github.com/bmstu-software-engineering/fork-RudyCentipede-4th_semester_BMSTU) `fork` `RudyCentipede` `common` - Раскрывает каждый жёский предмет 4го семестра. Ведь это с референцы, гайды, литература и кошкодевочки ♥️ 
-
 - [**IU7-Bachelor-Course**](https://github.com/bmstu-software-engineering/fork-Mansurow-IU7-Bachelor-Course) `general` - 🐳 Курс Бакалавриата кафедры ИУ7 "Программной инженерии" в МГТУ имени Н. Э. Баумана (2020 - 2024 гг.)
 - [**Discussions**](https://github.com/bmstu-software-engineering/discussions) - Обсуждения и вопросы
 - [**BMSTU**](https://github.com/bmstu-software-engineering/fork-Winterpuma-BMSTU) `fork` `Winterpuma` `general` - Объединение всех учебных репозиториев от 2022 года
@@ -51,7 +51,7 @@ ETA ответа 5 рабочих дней.
 - [**bmstu**](https://github.com/bmstu-software-engineering/fork-maxerMU-bmstu) `fork` `maxerMU` - bmstu iu7 labs
 - [**iu7**](https://github.com/bmstu-software-engineering/fork-dKosarevsky-iu7) `fork` `dKosarevsky` - Различные материалы по обучению в ИУ7
 - [**BMSTU**](https://github.com/bmstu-software-engineering/fork-Juliasunn-BMSTU) `fork` `Juliasunn` - Университетские лабораторные работы
-- [lks-storage][https://github.com/bmstu-software-engineering/lks-storage] `lks` - Дампы ЛКС-а 
+- [lks-storage](https://github.com/bmstu-software-engineering/lks-storage) `lks` - Дампы ЛКС-а
 ## 1 курс
 
 ### 🐍 Python (1-2 семестр)
@@ -63,6 +63,9 @@ ETA ответа 5 рабочих дней.
 - [**IU7_sem1_py**](https://github.com/bmstu-software-engineering/fork-pai0id-IU7_sem1_py) `fork` `pai0id` - Лабы по Python ИУ7 2022
 - [**IU7_sem2_py**](https://github.com/bmstu-software-engineering/fork-pai0id-IU7_sem2_py) `fork` `pai0id` - Лабы по Python ИУ7 2023
 - [**Python_1_course_BMSTU**](https://github.com/bmstu-software-engineering/fork-Lesa-yps-Python_1_course_BMSTU) `fork` `Lesa-yps` - Материалы по Python 1 курса МГТУ
+
+### 🐍 Python часть 2 (2 семестр)
+- [**python-part-2-2025**](https://github.com/bmstu-software-engineering/python-part-2-2025) `Питон2` - Лабы по питону
 
 ### 🖥️ Проектно-технологическая практика (ПТП)
 - [**IU7-Linux**](https://github.com/bmstu-software-engineering/fork-Danilado-IU7-Linux) `PTP` `ПТП` - Работы по курсу ПТП (знакомство с Linux)
@@ -98,9 +101,6 @@ ETA ответа 5 рабочих дней.
 ### 🧰 Электроника (3 семестр)
 - [**Electronics_3_sem_BMSTU**](https://github.com/bmstu-software-engineering/fork-Lesa-yps-Electronics_3_sem_BMSTU) `fork` `Lesa-yps` - Электроника 3 семестр МГТУ
 
-### 🐍 Python часть 2 (4 семестр)
-- [**python-part-2-2025**](https://github.com/bmstu-software-engineering/python-part-2-2025) `Питон2` - Лабы по питону
-
 ### 📊 Вычислительные алгоритмы (ВычАлги) - 4 семестр
 - [**ca-2025-problems**](https://github.com/bmstu-software-engineering/ca-2025-problems) `CA` `вопросы` - Вопросы по вычалгам
 - [**IU7-CA**](https://github.com/bmstu-software-engineering/fork-Danilado-IU7-CA) `ca` `ВычАлги` - Работы по курсу Вычислительные алгоритмы
@@ -132,24 +132,6 @@ ETA ответа 5 рабочих дней.
 - [**BMSTU-CG**](https://github.com/bmstu-software-engineering/fork-AskaryanKarine-BMSTU-CG) `fork` `AskaryanKarine` `КГ` - ИУ7, 4 сем, компьютерная графика (2022)
 - [**IU7_sem4_cg**](https://github.com/bmstu-software-engineering/fork-pai0id-IU7_sem4_cg) `fork` `pai0id` - Лабы по КГ ИУ7 2024
 - [**Computer_Graphics_4_sem_BMSTU**](https://github.com/bmstu-software-engineering/fork-Lesa-yps-Computer_Graphics_4_sem_BMSTU) `fork` `Lesa-yps` - Компьютерная графика 4 семестр МГТУ
-
-### 🎯 Объектно-ориентированное программирование (ООП) - 4 семестр
-- [**OOP-2025**](https://github.com/bmstu-software-engineering/OOP-2025) - Лабы по ООП ❤️
-- [**OOP-2025-problems**](https://github.com/bmstu-software-engineering/OOP-2025-problems) `ООП` `problems` - Различные ошибки, которые можно допустить при выполнении лабораторных по ООП
-- [**BMSTU_OOP_INFO**](https://github.com/bmstu-software-engineering/fork-AleksandrKozyrnovD-BMSTU_OOP_INFO) `fork` `AleksandrKozyrnovD` - Задания ООП 2024
-- [**BMSTU_OOP**](https://github.com/bmstu-software-engineering/fork-HanSoloCh-BMSTU_OOP) `ООП` - Лабораторные работы по курсу "Объектно-ориентированное программирование"
-- [**IU7-OOP**](https://github.com/bmstu-software-engineering/fork-Danilado-IU7-OOP) `OOP` `ООП` - Работы по курсу ООП кафедры ИУ7
-- [**IU7-4_semester_OOP**](https://github.com/bmstu-software-engineering/fork-mtKepochka-IU7-4_semester_OOP) - Лабораторные работы по ООП 4 семестра ИУ7
-- [**IU7_sem4_oop**](https://github.com/bmstu-software-engineering/fork-pai0id-IU7_sem4_oop) `fork` `pai0id` - Лабы по ООП ИУ7 2024
-- [**bmstu-iu7-4sem-OOP**](https://github.com/bmstu-software-engineering/fork-Mansurow-bmstu-iu7-4sem-OOP) - ⛔ Объектно-ориентированное программирование (4 семестр)
-- [**BMSTU-OOP-CPP**](https://github.com/bmstu-software-engineering/fork-Inspirate789-BMSTU-OOP-CPP) `fork` `Inspirate789` - 🔮 Лабораторные работы по курсу "Объектно-ориентированное программирование"
-- [**bmstu-oop-cpp**](https://github.com/bmstu-software-engineering/fork-mRrvz-bmstu-oop-cpp) `fork` `mRrvz` - ☠️ Объектно-ориентированное программирование (ООП). МГТУ им. Баумана
-- [**oop-bmstu-iu7**](https://github.com/bmstu-software-engineering/fork-amunra2-oop-bmstu-iu7) `fork` - 🦫 Лабораторные работы по ООП в МГТУ им Н.Э. Баумана
-- [**bmstu_OOP**](https://github.com/bmstu-software-engineering/fork-Winterpuma-bmstu_OOP) `fork` `Winterpuma` - МГТУ, ИУ7-4, Объектно Ориентированное Программирование (2019)
-- [**bmstu-oop**](https://github.com/bmstu-software-engineering/fork-MyMiDiII-bmstu-oop) `fork` `MyMiDiII` - 🇨➕➕ Объектно-ориентированное программирование
-- [**iu7_oop_2027**](https://github.com/bmstu-software-engineering/fork-Nna2291-iu7_oop_2027) `fork` `Nna2291` `ООП` - ГДЗ по ООП
-- [**Object-Oriented_Programming_4_sem_BMSTU**](https://github.com/bmstu-software-engineering/fork-Lesa-yps-Object-Oriented_Programming_4_sem_BMSTU) `fork` `Lesa-yps` - Объектно-ориентированное программирование 4 семестр МГТУ
-- [**BMSTU-OOP-lections**](https://github.com/bmstu-software-engineering/fork-AskaryanKarine-BMSTU-OOP-lections) `fork` `AskaryanKarine` `ООП` `Лекции` - Лекции по ООП
 
 ### 🎯 Объектно-ориентированное программирование (ООП) - 4 семестр
 - [**OOP-2025**](https://github.com/bmstu-software-engineering/OOP-2025) - Лабы по ООП ❤️
@@ -332,6 +314,7 @@ ETA ответа 5 рабочих дней.
 ### ⚙️ Практика (6 семестр)
 - [**bmstu-6sem-prac**](https://github.com/bmstu-software-engineering/fork-KatySupr-bmstu-6sem-prac) `fork` `KatySupr` - Практика 6 семестр МГТУ
 
+## 4 курс
 ### 🛡️ Защита информации (7 семестр)
 - [**bmstu_security**](https://github.com/bmstu-software-engineering/fork-Winterpuma-bmstu_security) `fork` `Winterpuma` - МГТУ, ИУ7-7, Защита Информации (2020)
 - [**bmstu-is**](https://github.com/bmstu-software-engineering/fork-MyMiDiII-bmstu-is) `fork` `MyMiDiII` - 🛡 Защита информации
@@ -413,7 +396,7 @@ ETA ответа 5 рабочих дней.
 ### 🧠 Нейронные сети (8 семестр)
 - [**bmstu_neural-networks**](https://github.com/bmstu-software-engineering/fork-Winterpuma-bmstu_neural-networks) `fork` `Winterpuma` - МГТУ, ИУ7-8, Нейронные Сети (2021)
 
-## 4 курс
+## Магистратура...
 
 ### 🔄 Конструирование компиляторов (10 семестр)
 - [**bmstu-cc-oberon-python-compiler**](https://github.com/bmstu-software-engineering/fork-AndreevAA-bmstu-cc-oberon-python-compiler) `fork` `AndreevAA` - Конструирование компиляторов для Oberon-Python
